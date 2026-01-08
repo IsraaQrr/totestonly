@@ -1,0 +1,99 @@
+/* -------- RESET -------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* -------- BASE -------- */
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: #faf8f5;
+  color: #2e2e2e;
+  line-height: 1.6;
+}
+
+h2, h3, h4 {
+  font-weight: 500;
+}
+
+p {
+  color: #555;
+}
+
+/* -------- HERO -------- */
+.hero {
+  background: linear-gradient(135deg, #f3ece6, #e6dcd2);
+  padding: 2rem 1.5rem 5rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto 4rem;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.hero-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.6rem;
+  margin-bottom: 1rem;
+}
+
+/* -------- LAYOUT -------- */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+section {
+  margin-bottom: 4rem;
+}
+
+section h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+/* -------- MENU -------- */
+.menu-grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.menu-card {
+  background-color: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  flex: 1 1 260px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.07);
+  transition: transform 0.2s ease;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover; }
